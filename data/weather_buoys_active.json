@@ -401,14 +401,6 @@
     ]
   },
   {
-    "id": "41082",
-    "kinds": [
-      "ocean",
-      "srad",
-      "txt"
-    ]
-  },
-  {
     "id": "41083",
     "kinds": [
       "ocean",
@@ -958,6 +950,12 @@
     ]
   },
   {
+    "id": "44074",
+    "kinds": [
+      "txt"
+    ]
+  },
+  {
     "id": "44079",
     "kinds": [
       "ocean",
@@ -1117,15 +1115,6 @@
   {
     "id": "44489",
     "kinds": [
-      "txt"
-    ]
-  },
-  {
-    "id": "45012",
-    "kinds": [
-      "spec",
-      "spectral",
-      "supl",
       "txt"
     ]
   },
@@ -1536,6 +1525,8 @@
   {
     "id": "46086",
     "kinds": [
+      "spec",
+      "spectral",
       "supl",
       "txt"
     ]
@@ -2800,12 +2791,6 @@
     ]
   },
   {
-    "id": "BRIM2",
-    "kinds": [
-      "ocean"
-    ]
-  },
-  {
     "id": "BRND1",
     "kinds": [
       "txt"
@@ -3038,6 +3023,12 @@
     ]
   },
   {
+    "id": "CMLN3",
+    "kinds": [
+      "txt"
+    ]
+  },
+  {
     "id": "CMTI2",
     "kinds": [
       "txt"
@@ -3159,8 +3150,7 @@
     "id": "CWAF1",
     "kinds": [
       "ocean",
-      "rain",
-      "txt"
+      "rain"
     ]
   },
   {
@@ -4348,12 +4338,6 @@
   },
   {
     "id": "MHBT2",
-    "kinds": [
-      "txt"
-    ]
-  },
-  {
-    "id": "MHPA1",
     "kinds": [
       "txt"
     ]
