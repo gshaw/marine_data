@@ -5016,7 +5016,7 @@
     "hull": "2.6D84",
     "payload": "DART II payload",
     "forecasts": [],
-    "note": "As of 12/5/25, the buoy from station 43412 has gone adrift. For updated positions, click here https://www.ndbc.noaa.gov/nws_special/43412.txt"
+    "note": "As of 12/5/25, the buoy from station 43412 has gone adrift. For updated positions, click here here."
   },
   {
     "id": "43413",
@@ -5031,7 +5031,7 @@
     "hull": "2.6D12",
     "payload": "DART II payload",
     "forecasts": [],
-    "note": "As of 0115z, 11/3/26 buoy 2.6D12 has gone adrift and will be restored to service based on planned Maintenance schedules. The latest position can be found here. https://www.ndbc.noaa.gov/nws_special/43413.txt"
+    "note": "As of 0115z, 11/3/26 buoy 2.6D12 has gone adrift and will be restored to service based on planned Maintenance schedules. The latest position can be found here."
   },
   {
     "id": "44001",
@@ -9738,7 +9738,7 @@
     "forecasts": [
       "FZAK51.PAFC"
     ],
-    "note": "As of 12/1/26, the buoy at station 46080 has gone adrift. To view the latest positions for the buoy, click here: https://www.ndbc.noaa.gov/nws_special/46080.txt"
+    "note": "As of 12/3/26, the buoy at station 46080 has been recovered."
   },
   {
     "id": "46081",
@@ -9772,7 +9772,7 @@
     "forecasts": [
       "FZAK52.PAJK"
     ],
-    "note": "As of 0300z, 11/10/26, the buoy from station 46082 has gone adrift. To view the latest positions for the buoy, click here."
+    "note": "Buoy recovered from adrift 12/2/26."
   },
   {
     "id": "46083",
