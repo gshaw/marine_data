@@ -5190,6 +5190,12 @@
     ]
   },
   {
+    "id": "PSXC1",
+    "kinds": [
+      "txt"
+    ]
+  },
+  {
     "id": "PTAT2",
     "kinds": [
       "supl",
@@ -5716,12 +5722,6 @@
   },
   {
     "id": "TAQT2",
-    "kinds": [
-      "txt"
-    ]
-  },
-  {
-    "id": "TAWM4",
     "kinds": [
       "txt"
     ]
