@@ -257,6 +257,12 @@
     ]
   },
   {
+    "id": "41037",
+    "kinds": [
+      "ocean"
+    ]
+  },
+  {
     "id": "41038",
     "kinds": [
       "ocean",
@@ -686,6 +692,19 @@
       "spec",
       "spectral",
       "supl",
+      "txt"
+    ]
+  },
+  {
+    "id": "42066",
+    "kinds": [
+      "spec",
+      "txt"
+    ]
+  },
+  {
+    "id": "42067",
+    "kinds": [
       "txt"
     ]
   },
