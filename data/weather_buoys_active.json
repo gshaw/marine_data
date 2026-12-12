@@ -259,7 +259,8 @@
   {
     "id": "41037",
     "kinds": [
-      "ocean"
+      "ocean",
+      "txt"
     ]
   },
   {
@@ -964,6 +965,13 @@
   },
   {
     "id": "44072",
+    "kinds": [
+      "ocean",
+      "txt"
+    ]
+  },
+  {
+    "id": "44073",
     "kinds": [
       "ocean",
       "txt"
@@ -2104,6 +2112,15 @@
   },
   {
     "id": "51211",
+    "kinds": [
+      "adcp",
+      "spec",
+      "spectral",
+      "txt"
+    ]
+  },
+  {
+    "id": "51212",
     "kinds": [
       "adcp",
       "spec",
@@ -5984,6 +6001,12 @@
   },
   {
     "id": "VCAT2",
+    "kinds": [
+      "txt"
+    ]
+  },
+  {
+    "id": "VCVA2",
     "kinds": [
       "txt"
     ]
