@@ -4363,14 +4363,14 @@
     "ownerCode": "N",
     "ownerName": "NDBC",
     "ownerCountryCode": "US",
-    "hasBuoyCam": true,
+    "hasBuoyCam": false,
     "type": "3-meter discus buoy",
     "hull": "3D66",
     "payload": "SCOOP payload",
     "forecasts": [
       "FZNT23.KNHC"
     ],
-    "note": null
+    "note": "As of 12/12/26, the buoy from station 42057 has gone adrift. for updated positions. click here: https://www.ndbc.noaa.gov/nws_special/42057.txt"
   },
   {
     "id": "42058",
@@ -25199,7 +25199,7 @@
     "ownerCountryCode": "US",
     "hasBuoyCam": false,
     "type": "C-MAN Station",
-    "hull": null,
+    "hull": "2.6D57",
     "payload": "SM+ Payload",
     "forecasts": [
       "FZUS56.KPQR"

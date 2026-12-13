@@ -3125,8 +3125,7 @@
   {
     "id": "CPXC1",
     "kinds": [
-      "ocean",
-      "txt"
+      "ocean"
     ]
   },
   {
@@ -3564,12 +3563,6 @@
     ]
   },
   {
-    "id": "GBQN3",
-    "kinds": [
-      "ocean"
-    ]
-  },
-  {
     "id": "GBTF1",
     "kinds": [
       "ocean",
@@ -3937,12 +3930,6 @@
   },
   {
     "id": "KGCA2",
-    "kinds": [
-      "txt"
-    ]
-  },
-  {
-    "id": "KGHB",
     "kinds": [
       "txt"
     ]
