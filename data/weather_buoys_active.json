@@ -195,6 +195,8 @@
   {
     "id": "41008",
     "kinds": [
+      "spec",
+      "spectral",
       "supl",
       "txt"
     ]
@@ -1025,7 +1027,6 @@
   {
     "id": "44088",
     "kinds": [
-      "adcp",
       "spec",
       "spectral",
       "txt"
@@ -3655,12 +3656,6 @@
     ]
   },
   {
-    "id": "GTQF1",
-    "kinds": [
-      "ocean"
-    ]
-  },
-  {
     "id": "GTRM4",
     "kinds": [
       "txt"
@@ -4622,12 +4617,6 @@
   },
   {
     "id": "NLHC3",
-    "kinds": [
-      "txt"
-    ]
-  },
-  {
-    "id": "NLXA2",
     "kinds": [
       "txt"
     ]
