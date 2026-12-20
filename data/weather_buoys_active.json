@@ -867,7 +867,6 @@
     "id": "44030",
     "kinds": [
       "adcp",
-      "ocean",
       "txt"
     ]
   },
@@ -1342,6 +1341,8 @@
   {
     "id": "46053",
     "kinds": [
+      "spec",
+      "spectral",
       "supl",
       "txt"
     ]
@@ -1470,16 +1471,14 @@
     ]
   },
   {
-    "id": "46083",
+    "id": "46081",
     "kinds": [
-      "spec",
-      "spectral",
       "supl",
       "txt"
     ]
   },
   {
-    "id": "46084",
+    "id": "46083",
     "kinds": [
       "spec",
       "spectral",
@@ -1705,14 +1704,6 @@
   },
   {
     "id": "46215",
-    "kinds": [
-      "spec",
-      "spectral",
-      "txt"
-    ]
-  },
-  {
-    "id": "46218",
     "kinds": [
       "spec",
       "spectral",
@@ -5022,13 +5013,6 @@
   {
     "id": "PHBP1",
     "kinds": [
-      "txt"
-    ]
-  },
-  {
-    "id": "PHCT2",
-    "kinds": [
-      "spec",
       "txt"
     ]
   },
