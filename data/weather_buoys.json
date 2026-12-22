@@ -2363,14 +2363,14 @@
     "ownerCode": "N",
     "ownerName": "NDBC",
     "ownerCountryCode": "US",
-    "hasBuoyCam": true,
+    "hasBuoyCam": false,
     "type": "3-meter discus buoy",
     "hull": "3D70",
     "payload": "SCOOP payload",
     "forecasts": [
       "FZNT23.KNHC"
     ],
-    "note": null
+    "note": "As of 12/18/26, the buoy from station 41044 has gone adrift. For updated positions, click here here."
   },
   {
     "id": "41046",
