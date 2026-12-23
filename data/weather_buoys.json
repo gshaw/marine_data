@@ -8652,7 +8652,7 @@
     "ownerCode": "N",
     "ownerName": "NDBC",
     "ownerCountryCode": "US",
-    "hasBuoyCam": true,
+    "hasBuoyCam": false,
     "type": "3-meter foam buoy w/ seal cage",
     "hull": "3DV13",
     "payload": "SCOOP payload",
@@ -8822,9 +8822,9 @@
     "ownerName": "NDBC",
     "ownerCountryCode": "US",
     "hasBuoyCam": false,
-    "type": "Uncrewed Surface Vehicle",
+    "type": "3-meter discus buoy w/ seal cage",
     "hull": null,
-    "payload": "DataXplorer",
+    "payload": "SCOOP payload",
     "forecasts": [
       "FZUS56.KMTR"
     ],
