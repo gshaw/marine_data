@@ -178,12 +178,6 @@
     ]
   },
   {
-    "id": "32413",
-    "kinds": [
-      "dart"
-    ]
-  },
-  {
     "id": "41004",
     "kinds": [
       "spec",
@@ -291,15 +285,6 @@
   },
   {
     "id": "41043",
-    "kinds": [
-      "spec",
-      "spectral",
-      "supl",
-      "txt"
-    ]
-  },
-  {
-    "id": "41044",
     "kinds": [
       "spec",
       "spectral",
@@ -1296,8 +1281,6 @@
   {
     "id": "46053",
     "kinds": [
-      "spec",
-      "spectral",
       "supl",
       "txt"
     ]
@@ -3764,12 +3747,6 @@
     ]
   },
   {
-    "id": "JCTN4",
-    "kinds": [
-      "ocean"
-    ]
-  },
-  {
     "id": "JKYF1",
     "kinds": [
       "ocean",
@@ -5673,12 +5650,6 @@
   },
   {
     "id": "TAQT2",
-    "kinds": [
-      "txt"
-    ]
-  },
-  {
-    "id": "TAWM4",
     "kinds": [
       "txt"
     ]
