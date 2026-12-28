@@ -1109,6 +1109,13 @@
     ]
   },
   {
+    "id": "45213",
+    "kinds": [
+      "spec",
+      "txt"
+    ]
+  },
+  {
     "id": "45214",
     "kinds": [
       "spec",
@@ -1438,6 +1445,8 @@
   {
     "id": "46086",
     "kinds": [
+      "spec",
+      "spectral",
       "supl",
       "txt"
     ]
@@ -4280,6 +4289,12 @@
   },
   {
     "id": "MHBT2",
+    "kinds": [
+      "txt"
+    ]
+  },
+  {
+    "id": "MHPA1",
     "kinds": [
       "txt"
     ]
