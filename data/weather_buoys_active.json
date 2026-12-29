@@ -1095,13 +1095,6 @@
     ]
   },
   {
-    "id": "45161",
-    "kinds": [
-      "spec",
-      "txt"
-    ]
-  },
-  {
     "id": "45212",
     "kinds": [
       "spec",
@@ -3066,12 +3059,6 @@
     ]
   },
   {
-    "id": "CPXC1",
-    "kinds": [
-      "ocean"
-    ]
-  },
-  {
     "id": "CRGA2",
     "kinds": [
       "supl",
@@ -3137,13 +3124,6 @@
   {
     "id": "CXHN6",
     "kinds": [
-      "txt"
-    ]
-  },
-  {
-    "id": "CXLM2",
-    "kinds": [
-      "ocean",
       "txt"
     ]
   },
@@ -4325,12 +4305,6 @@
     ]
   },
   {
-    "id": "MIXA2",
-    "kinds": [
-      "txt"
-    ]
-  },
-  {
     "id": "MKGM4",
     "kinds": [
       "txt"
@@ -4559,6 +4533,12 @@
   },
   {
     "id": "NLHC3",
+    "kinds": [
+      "txt"
+    ]
+  },
+  {
+    "id": "NLXA2",
     "kinds": [
       "txt"
     ]
@@ -5997,12 +5977,6 @@
   },
   {
     "id": "WEBM1",
-    "kinds": [
-      "ocean"
-    ]
-  },
-  {
-    "id": "WEQM1",
     "kinds": [
       "ocean"
     ]
