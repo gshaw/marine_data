@@ -16,12 +16,6 @@
     ]
   },
   {
-    "id": "14048",
-    "kinds": [
-      "txt"
-    ]
-  },
-  {
     "id": "14049",
     "kinds": [
       "txt"
@@ -189,8 +183,6 @@
   {
     "id": "41008",
     "kinds": [
-      "spec",
-      "spectral",
       "supl",
       "txt"
     ]
@@ -1092,6 +1084,13 @@
   {
     "id": "44489",
     "kinds": [
+      "txt"
+    ]
+  },
+  {
+    "id": "45161",
+    "kinds": [
+      "spec",
       "txt"
     ]
   },
@@ -3772,6 +3771,12 @@
     ]
   },
   {
+    "id": "JOBP4",
+    "kinds": [
+      "ocean"
+    ]
+  },
+  {
     "id": "JOQP4",
     "kinds": [
       "ocean"
@@ -4304,6 +4309,12 @@
   },
   {
     "id": "MIST2",
+    "kinds": [
+      "txt"
+    ]
+  },
+  {
+    "id": "MIXA2",
     "kinds": [
       "txt"
     ]
